@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="app">
+            <h1>Generate a <span>random password</span></h1>
+            <h2>Never use an insecure password again.</h2>
+            <div id="btn-len">
+                <button id="gen-btn" onclick="genPass()">Generate passwords</button>
+                <div id="params">
+                    <div class="toggle">
+                        <h4 class="param-txt">Length: </h4>
+                        <input type="number" value="12" max="15" min="6" id="length">
+                    </div>
+                    
+                    <div class="toggle">
+                        <h4 class="param-txt">Numbers: </h4>
+                        <input type="checkbox" class="check" id="num-check" checked>
+                    </div>
+                    
+                    <div class="toggle">
+                        <h4 class="param-txt">Symbols: </h4>
+                        <input type="checkbox" class="check" id="sym-check" checked>
+                    </div>
+                        
+    
+                </div>
+            </div>
+            <hr>
+            <div id="passwords">
+                <div class="pass-box">
+                    <h3 class="pass" id="pass-el-1"></h3>
+                    <button class="cp-btn" id="cp-btn-el-1" onclick="cp1()">Copy</button>
+                </div>
+                
+                <div class="pass-box">
+                    <h3 class="pass" id="pass-el-2"></h3>
+                    <button class="cp-btn" id="cp-btn-el-2" onclick="cp2()">Copy</button>
+                </div>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
